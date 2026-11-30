@@ -1,0 +1,10 @@
+{
+  "name": "Offline PO Database",
+  "short_name": "Offline PO",
+  "description": "Aplikasi untuk melihat data Purchase Order dari Google Sheets secara offline.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f6fa",
+  "theme_color": "#123b63",
+  "icons": []
+}

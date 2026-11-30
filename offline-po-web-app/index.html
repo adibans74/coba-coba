@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#123b63">
+  <title>Offline PO Database</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><div class="logo">PO</div><div><h1>OFFLINE PO DATABASE</h1><p>Purchase Order Monitoring</p></div></div>
+    <div class="status"><span id="netDot" class="dot"></span><span id="netText">Memeriksa koneksi...</span></div>
+  </header>
+  <main class="container">
+    <section class="toolbar">
+      <div><h2>Data Spreadsheet</h2><p id="lastSync">Belum ada data tersimpan</p></div>
+      <button id="syncBtn" class="primary">↻ Sinkronkan</button>
+    </section>
+    <section class="stats">
+      <article><span>Total baris</span><strong id="totalRows">—</strong></article>
+      <article><span>Kolom</span><strong id="totalCols">—</strong></article>
+      <article><span>Sumber data</span><strong>Google Sheets</strong></article>
+    </section>
+    <section class="panel">
+      <div class="searchrow">
+        <input id="search" type="search" placeholder="Cari PO, PR, material, supplier, atau kata kunci..." autocomplete="off">
+        <button id="clearBtn" class="secondary">Reset</button>
+      </div>
+      <div id="message" class="message">Memuat data spreadsheet...</div>
+      <div class="tablewrap"><table id="dataTable"><thead></thead><tbody></tbody></table></div>
+      <div class="foot"><span id="rowInfo">0 data</span><span>Data offline menggunakan sinkronisasi terakhir</span></div>
+    </section>
+    <p class="note">Aplikasi ini hanya menampilkan data. Perubahan pada Google Sheets tidak dilakukan dari aplikasi ini.</p>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
